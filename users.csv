@@ -1,0 +1,6 @@
+id,username,email,password_hash,is_admin,created_at,updated_at
+660e8400-e29b-41d4-a716-446655440001,"admin","admin@clothstore.com","$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",true,"2024-01-15T09:00:00Z","2024-01-15T09:00:00Z"
+660e8400-e29b-41d4-a716-446655440002,"johndoe","john@example.com","$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",false,"2024-01-15T10:00:00Z","2024-01-15T10:00:00Z"
+660e8400-e29b-41d4-a716-446655440003,"janesmith","jane@example.com","$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",false,"2024-01-15T11:00:00Z","2024-01-15T11:00:00Z"
+660e8400-e29b-41d4-a716-446655440004,"mikejohnson","mike@example.com","$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",false,"2024-01-15T12:00:00Z","2024-01-15T12:00:00Z"
+660e8400-e29b-41d4-a716-446655440005,"sarahwilson","sarah@example.com","$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",false,"2024-01-15T13:00:00Z","2024-01-15T13:00:00Z"
